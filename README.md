@@ -39,7 +39,7 @@ Cartea & Figueroa's (Cartea, A. and Figueroa, M. G. Appl. Math. Fin. 12, 4
 
 The log spot price is decomposed as
 
-![equation](https://latex.codecogs.com/gif.latex?%5Cdpi%7B110%7D%5Cmathrm%7Bln%7DS(t)=f(t)&plus;X(t))
+![equation](https://latex.codecogs.com/svg.latex?%5Cdpi%7B110%7D%5Cmathrm%7Bln%7DS(t)=f(t)&plus;X(t))
 
 - `f(t)` — a deterministic seasonal curve (annual sinusoid + linear trend).
 - `X(t)` — a stochastic residual following a mean-reverting jump-diffusion
