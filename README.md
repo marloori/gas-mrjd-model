@@ -224,6 +224,4 @@ goodness-of-fit).
 
 ## License
 
-MIT — see the parameters/authorship in `pyproject.toml`; add a `LICENSE`
-file with your name before publishing if you want an explicit license file
-on GitHub.
+MIT License
