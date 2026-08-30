@@ -40,7 +40,8 @@ Cartea & Figueroa's (Cartea, A. and Figueroa, M. G. Appl. Math. Fin. 12, 4
 The log spot price is decomposed as
 
 ```
-ln S(t) = f(t) + X(t)
+![equation](ln S(t) = f(t) + X(t)](https://latex.codecogs.com/svg.image?%5Cmathrm%7Bln%7DS(t)=f(t)&plus;X(t))
+
 ```
 
 - `f(t)` — a deterministic seasonal curve (annual sinusoid + linear trend).
