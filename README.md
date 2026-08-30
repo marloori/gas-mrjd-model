@@ -40,7 +40,7 @@ Cartea & Figueroa's (Cartea, A. and Figueroa, M. G. Appl. Math. Fin. 12, 4
 The log spot price is decomposed as
 
 ```
-![equation](https://latex.codecogs.com/svg.image?%5Cmathrm%7Bln%7DS(t)=f(t)&plus;X(t))
+![equation](http://latex.codecogs.com/svg.image?%5Cmathrm%7Bln%7DS(t)=f(t)&plus;X(t))
 
 ```
 
