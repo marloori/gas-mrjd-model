@@ -11,3 +11,4 @@ outputs/
 *.png
 !examples/*.png
 .DS_Store
+resources/
